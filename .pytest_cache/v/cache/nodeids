@@ -1,0 +1,7 @@
+[
+  "test/test_main.py::test_create_ticket",
+  "test/test_main.py::test_delete_ticket",
+  "test/test_main.py::test_get_tickets",
+  "test/test_main.py::test_home",
+  "test/test_main.py::test_update_ticket"
+]
